@@ -1,0 +1,7 @@
+# Windows / OneDrive / macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.tmp
+push_github.bat
